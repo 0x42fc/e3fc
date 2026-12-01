@@ -1,4 +1,4 @@
-Copyright (c) 2026, e3@
+Copyright (c) 2026, e3@ AKA shujaqureshi
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
