@@ -26,7 +26,6 @@ namespace elf = formats::elf;
 
 
 // ELF metadata formatting
-
 const char* elf_file_type_name(std::uint16_t type)
 {
     switch (type) {
@@ -73,7 +72,6 @@ const char* version_status_name(
 }
 
 // Common formatting helpers
-
 void print_hex_byte(std::byte byte)
 {
     const auto value = std::to_integer<std::uint8_t>(byte);
