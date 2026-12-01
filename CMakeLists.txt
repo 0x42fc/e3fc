@@ -7,10 +7,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 
-# ============================================================
 # IR library
-# ============================================================
-
 add_library(e3fc_ir STATIC
 
     src/ir/ir.cpp
@@ -46,10 +43,7 @@ target_include_directories(e3fc_ir
 )
 
 
-# ============================================================
-# Main e3fc executable
-# ============================================================
-
+# Main executable
 add_executable(e3fc
 
     src/main.cpp
@@ -62,10 +56,7 @@ target_link_libraries(e3fc
 )
 
 
-# ============================================================
 # Compiler warnings
-# ============================================================
-
 function(e3fc_apply_warnings target)
 
     if(MSVC)
